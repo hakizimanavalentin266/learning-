@@ -1,0 +1,120 @@
+img{
+    width: 3;
+    height: 6cm;
+    margin-left: 5cm;
+    margin-top: 
+    4cm;
+    border-bottom-left-radius: 2cm;
+    border-top-right-radius:3cm ;
+}
+body{
+  overflow-x: hidden;  
+}
+.para{
+    margin-left:13cm ;
+    width: 10cm;
+    height: 4cm;
+    margin-top:-6cm ;
+    color: white;
+    font-family: cursive;
+}
+.all{
+    background-color: rgb(1, 1, 31);
+    height: 13cm;
+    width: 25cm;
+    margin-left:5cm;
+    margin-top:2cm;
+    border-bottom-left-radius: 3cm;
+    border-top-right-radius: 3cm;
+    border-color: wheat;
+    
+}
+.button{
+    margin-left: 15cm;
+    margin-top: 2cm;
+    height: 1cm;
+    width: 4cm;
+    font-family: cursive;
+    border-bottom-left-radius: 3cm;
+    border-top-right-radius: 3cm;
+    
+}
+.logo{
+font-family: cursive;
+font-weight: 50%;
+margin-left: 14cm;
+font-size: 1cm;
+margin-top: 3cm;
+}
+*
+{
+    margin: 0;
+    padding: 0;
+}
+
+.na{
+    margin-top: 2cm;
+}
+.nav{
+    width: 14cm;
+    height: 1.5cm;
+    background-color: rgb(7, 7, 58);
+    margin-left: 24cm;
+    justify-content: space-between;
+    align-items: center;
+    display:flex;
+    margin-top: 1cm;
+    border-bottom-left-radius: 10rem;
+    border-top-left-radius: 10rem;
+    
+}
+a{
+    text-decoration: none;
+    color: white ;
+    font-family: cursive;
+    transition: 1s;
+}
+a:hover{
+    color: blue;
+}
+li{
+    display: inline;
+    margin-left: 1cm;
+}
+.butt{
+    transition: 1s;
+    width: 4cm;
+    height: 1cm;
+    background-color: rgb(6, 6, 59);
+}
+.butt:hover{
+    transform: translateY(10px);
+}
+.but{
+    width: 4cm;
+    height: 1cm;
+    margin-top: 2cm;
+    margin-left: 1cm;
+    color: black;
+    background-color: rgb(2, 2, 59);
+    transition: 1s;
+}
+.but:hover{
+    transform: translateY(10px);
+}
+.log{
+    margin-left: 5cm;
+    background-color: rgb(6, 6, 61);
+    color: white;
+    width: 5cm;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 30px;
+    border-top-right-radius:30px ;
+    margin-top: -1.6cm;
+    height: 1.5cm;
+    font-family: cursive;
+}
+
+    
+
+
